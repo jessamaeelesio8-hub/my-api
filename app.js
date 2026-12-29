@@ -3,7 +3,7 @@ const { add } = require('./math');
 const app = express();
 
 app.get('/health', (req, res) => {
-  res.json({ status: 'ok', commit: process.env.RENDER_GIT_COMMIT || 'local' });
+ res.json({ status: 'ok', message: 'Hello from CI/CD', commit: process.env.RENDER_GIT_COMMIT || 'local' });
 });
 
 app.get('/add', (req, res) => {
